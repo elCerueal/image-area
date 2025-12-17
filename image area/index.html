@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Area MSN</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        h1 {
+            color: #222;
+        }
+        p {
+            color: #444;
+            max-width: 600px;
+            margin: auto;
+        }
+        .desc {
+            margin-top: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Image Area Pemain Sepak Bola</h1>
+    <p>Klik gambar pemain untuk melihat deskripsinya</p>
+
+    <!-- Gambar -->
+    <img src="msn.jpg" alt="Messi Neymar Suarez" usemap="#msnmap" width="600">
+
+    <!-- Image Map -->
+    <map name="msnmap">
+        <!-- Messi -->
+        <area shape="rect" coords="0,0,200,400" href="#messi" alt="Messi">
+
+        <!-- Neymar -->
+        <area shape="rect" coords="200,0,400,400" href="#neymar" alt="Neymar">
+
+        <!-- Suarez -->
+        <area shape="rect" coords="400,0,600,400" href="#suarez" alt="Suarez">
+    </map>
+
+    <!-- Deskripsi -->
+    <div class="desc" id="messi">
+        <h2>Lionel Messi</h2>
+        <p>
+            Lionel Messi adalah pemain asal Argentina yang dikenal dengan dribble cepat,
+            visi permainan luar biasa, dan kemampuan mencetak gol dari berbagai posisi.
+        </p>
+    </div>
+
+    <div class="desc" id="neymar">
+        <h2>Neymar Jr</h2>
+        <p>
+            Neymar adalah pemain asal Brasil yang terkenal dengan skill tinggi,
+            kreativitas, serta gaya bermain atraktif dan menghibur.
+        </p>
+    </div>
+
+    <div class="desc" id="suarez">
+        <h2>Luis Suárez</h2>
+        <p>
+            Luis Suárez adalah striker asal Uruguay yang memiliki insting gol tajam,
+            agresif di kotak penalti, dan kuat dalam duel dengan lawan.
+        </p>
+    </div>
+
+</body>
+</html>
